@@ -14,6 +14,7 @@ return new class extends Migration
         Schema::create('user_informations', function (Blueprint $table) {
             $table->id();
             $table->foreignId('user_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('designation_id')->constrained()->cascadeOnDelete();
             $table->string('relative_name')->nullable();
             $table->string('relative_phone')->nullable();
             $table->string('address')->nullable();
@@ -27,7 +28,7 @@ return new class extends Migration
             $table->string('nid')->nullable();
             $table->string('cv')->nullable();
             $table->string('joining_date')->nullable();
-            $table->string('designation')->nullable(); // Nurse, Doctor, etc.
+            // $table->string('designation')->nullable(); // Nurse, Doctor, etc.
             $table->string('employee_id')->nullable();
             $table->timestamps();
         });

@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\RoleController;
 use App\Http\Controllers\UsersController;
+use App\Http\Controllers\HrController;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 
@@ -31,6 +32,9 @@ Route::middleware('auth')->group(function () {
     Route::get('/roles', [RoleController::class, 'index_role'])->name('roles.index');
     Route::get('/roles/{id}/permissions', [RoleController::class, 'permissions']);
     Route::post('/roles/{id}/permissions', [RoleController::class, 'updatePermissions']);
+
+    // HR Management
+    Route::get('/hr/designation', [HrController::class, 'designationIndex'])->name('hr.designation');
 
 });
 

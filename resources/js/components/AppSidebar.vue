@@ -704,7 +704,7 @@ const mainNavItems: NavItem[] = [
         children: [
             {
             title: 'Add Designation',
-            href: '#',
+            href: '/hr/designation',
             icon: UserPlus,
             },
             {
